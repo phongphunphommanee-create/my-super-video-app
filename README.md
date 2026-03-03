@@ -1,16 +1,35 @@
-# my_super_video_app
+# 🎬 My Super Video App
 
-A new Flutter project.
+A Flutter mobile app for saving and watching YouTube videos — built with clean UI and smart features.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- 📌 Save YouTube links (persists after app restart)
+- 🎥 Watch videos with custom video player
+- 📊 Select video quality (360p / 720p / 1080p)
+- ⏩ Skip forward / backward 10 seconds
+- 🗑️ Delete saved videos by swiping left
+- 🚫 Duplicate video detection
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Built With
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- [Flutter](https://flutter.dev/)
+- [youtube_explode_dart](https://pub.dev/packages/youtube_explode_dart)
+- [video_player](https://pub.dev/packages/video_player)
+- [Hive](https://pub.dev/packages/hive_flutter)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 Screenshots
+
+_Coming soon_
+
+## 🚀 Getting Started
+```bash
+git clone https://github.com/phongphunphommanee-create/my-super-video-app.git
+cd my-super-video-app
+flutter pub get
+flutter run
+```
+
+## 👨‍💻 Developer
+
+Developed by **Phongphun** — Junior Flutter Developer
